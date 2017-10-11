@@ -1,5 +1,9 @@
 Welcome to the cmei-doc wiki!
+
 <https://github.com/Merry1227/cmei-doc/tree/gh-pages>
+
+另见：http://www.jianshu.com/u/31f609321463
+
 #[Java](https://github.com/Merry1227/cmei-doc/tree/gh-pages/java)
 #Scala
 #[Mysql](https://github.com/Merry1227/cmei-doc/tree/gh-pages/mysql)
